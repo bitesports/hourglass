@@ -39,3 +39,11 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Supabase
+.supabase/
+
+# Environment
+.env
+.env.local
+.env.*.local
